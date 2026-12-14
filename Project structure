@@ -1,0 +1,11 @@
+ShadowClient/
+├── build.gradle
+├── gradle.properties
+└── src/
+    └── client/
+        ├── java/
+        │   └── com/shadow/client/
+        │       ├── ShadowClient.java
+        │       └── PlacementModule.java
+        └── resources/
+            └── fabric.mod.json
